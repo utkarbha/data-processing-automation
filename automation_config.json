@@ -1,0 +1,31 @@
+{
+  "time_file": "data/raw/time_tracking.csv",
+  "output_directories": {
+    "processed_data": "output/processed_data",
+    "reports": "output/reports",
+    "logs": "output/logs"
+  },
+  "report_settings": {
+    "summary_group_column": "node_id"
+  },
+  "processes": {
+    "process_1": {
+      "input_file": "data/raw/process_1.csv",
+      "target_rate": 3.5,
+      "time_activity": "process_1_work",
+      "include_sla": true
+    },
+    "process_2": {
+      "input_file": "data/raw/process_2.csv",
+      "target_rate": 4.0,
+      "time_activity": "process_2_work",
+      "include_sla": false
+    },
+    "process_3": {
+      "input_file": "data/raw/process_3.csv",
+      "target_rate": 4.5,
+      "time_activity": "process_3_work",
+      "include_sla": true
+    }
+  }
+}

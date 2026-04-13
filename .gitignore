@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+output/
+processed_data/
+reports/
+logs/
+*.log
+
+# Raw generated input files
+data/raw/
+
+# Keep lightweight sample data in Git
+!data/sample/
+!data/sample/**
