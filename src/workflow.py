@@ -4,8 +4,8 @@ from datetime import datetime
 import traceback
 import sys
 
-from data_processing import DataProcessor
-from report_generator import ReportGenerator
+from src.data_processing import DataProcessor
+from src.report_generator import ReportGenerator
 
 
 class AutomationWorkflow:
